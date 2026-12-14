@@ -1,0 +1,34 @@
+# Local participant-level files and intermediate data
+/data/
+/raw/
+/private/
+/intermediate/
+/scratch/
+*.[dD][aA][tT]
+*.[xX][pP][tT]
+*.sas7bdat
+*.parquet
+*.feather
+*.pkl
+*.sqlite*
+*.zip
+*.gz
+*.csv
+*.tsv
+*.xlsx
+*.rds
+*.RData
+*.npy
+*.npz
+# Only reviewed aggregate tables belong here
+!reports/aggregate/*.csv
+# Local configuration, notebooks and caches
+.env
+.env.*
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.DS_Store

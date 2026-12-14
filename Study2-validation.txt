@@ -1,0 +1,63 @@
+Study 2 verification · 14 December 2026 UTC
+
+Study 1 publication commit at 2026-12-14T04:27:55Z
+https://github.com/joycesticks/phenoage-retest/blob/06113f286804ac2cce65b4880940f2ad4a347778/Study1-results.md
+Study 2 prior-access disclosure timestamp from ResearchHub 2026-12-14T06:09:06.516638Z
+https://www.researchhub.com/proposal/34060/does-a-high-phenoage-score-tend-to-fall/updates#comment-90727
+Full text and six link targets verified after reload at 2026-12-14T06:09:27.148Z
+
+The analysis files matched all 11 entries of the pre-data manifest at
+f4409117b80456e8c3f5b461b9b6ffd011b1e7e3. The input manifest and the Study 1
+aggregate JSON matched the files used for the first published analysis.
+No change was made to the frozen analyses or the protocol.
+
+Checks and first execution
+
+3,888 two-person scenarios plus worked examples pass
+All 28 blank fields and their prespecified numeric missing codes pass.
+scoring, selected cutoffs and eligibility cases pass. maximum direct error 4.547473508864641e-13
+valid count and diagnostic quantiles (9322, -3.0, 8.0)
+valid count and diagnostic quantiles (9362, 3.0, 4.0)
+valid count and diagnostic quantiles (8728, -6.666667, 4.0)
+All three diagnostic intervals must be withheld because valid draws < 9,500.
+Score interval edge cases pass. NumPy 2.3.5
+2026-12-14T06:09:40Z synthetic test environment {'Python': '3.12.16', 'system': 'Darwin', 'OS': '15.6', 'arch': 'arm64', 'numpy': '2.3.5', 'pandas': '2.2.3', 'scipy': 'absent'}
+PASS all 28 field ranges, blanks, numeric missing tokens, age, interval, fasting and duplicate rules
+PASS actual parser, intervals 1/6/4/2, creatinine, score, decomposition and 801 direct comparisons. Max error 4.547473508864641e-13
+PASS forward 9322 valid draws. Diagnostic endpoints (-3.0, 8.0) withheld
+PASS reverse 9362 valid draws. Diagnostic endpoints (3.0, 4.0) withheld
+PASS forward_minus_reverse 8728 valid draws. Diagnostic endpoints (-6.666667, 4.0) withheld
+PASS classification, fixed-age identity, example counts and means, sparse rules and score intervals
+PASS end-to-end synthetic Study 1 and Study 2, including reconciliation, missing inputs and empty cohorts
+2026-12-14T06:09:40Z PASS all production tests. No participant records accessed in these tests.
+Saved aggregate output for study2 2026-12-14T06:09:42Z
+
+Second calculation on the same records
+
+Run check_study2.py with the private data folder as its only argument after
+the tagged analysis, with assertions enabled, NumPy 2.3.5 and pandas 2.2.3.
+The script reads the SAS offsets separately, recomputes the scores, membership
+and all contrasts, and checks interval limits and valid draw counts. It uses
+the same data and random seed, so this is an implementation check.
+
+PASS main paired means, difference, valid draws and intervals
+PASS Study 1 reconciliation, four cells, excess, medians, Wilson and both rate difference intervals
+PASS 01a paired means, difference, valid draws and intervals
+PASS 01b paired means, difference, valid draws and intervals
+PASS 02 paired means, difference, valid draws and intervals
+PASS 03a paired means, difference, valid draws and intervals
+PASS 03b paired means, difference, valid draws and intervals
+PASS 03c paired means, difference, valid draws and intervals
+PASS 04 paired means, difference, valid draws and intervals
+PASS 05 paired means, difference, valid draws and intervals
+PASS 06a paired means, difference, valid draws and intervals
+PASS 06b paired means, difference, valid draws and intervals
+PASS independent recalculation using pandas 2.2.3 and NumPy 2.3.5
+
+Repeat run of the unchanged frozen analysis
+
+Started 2026-12-14T06:10:08Z and completed 2026-12-14T06:10:10Z.
+After excluding start and completion timestamps, all output fields were identical.
+All 47 bootstrap intervals retained 10,000 valid draws each. No intervals were
+omitted or flagged. Forward counts reconcile to 34 + 8 = 42 of 181 + 881 = 1,062.
+Reverse counts reconcile to 39 + 17 = 56 of 190 + 872 = 1,062.

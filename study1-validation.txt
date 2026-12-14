@@ -1,0 +1,23 @@
+Study 1 verification on the same NHANES III files
+14 December 2026 UTC
+
+After the frozen analysis, a second calculation read fixed-width columns from
+the SAS layouts with pandas and computed changes directly from marker differences.
+The following output gives the number of drops of at least five years, followed
+by the denominator. This is an implementation check on the original data.
+
+Primary 42 1062 PASS
+fasted 24 622 PASS
+session 42 1062 PASS
+both 24 622 PASS
+All intervals 83 1809 PASS
+Unknown interval 38 635 PASS
+CRP 27 919 PASS
+Age advanced 42 1062 PASS
+CRP recoded 43 1062 PASS
+PASS all directional thresholds, six distribution statistics and 36 marker means.
+No Study 2 comparisons performed. Independent computation with pandas 2.2.3
+
+A separate rerun of the tagged Study 1 code at 04:22:43–04:22:44 UTC
+reproduced every field of the aggregate JSON except for execution timestamps.
+The SVG histogram was byte-for-byte identical. No analytic rule changed.

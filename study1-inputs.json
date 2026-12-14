@@ -1,0 +1,29 @@
+{
+  "recorded_utc": "2026-12-14T04:17:08Z",
+  "files": {
+    "lab.sas": {
+      "url": "https://wwwn.cdc.gov/nchs/data/nhanes3/1a/lab.sas",
+      "retrieved_utc": "2026-12-14T03:45:16Z",
+      "bytes": 42079,
+      "sha256": "fe804748e3881bb8f2a92c57af816d603bdd02e1587f835547cbfc4f82ab8304"
+    },
+    "lab.dat": {
+      "url": "https://wwwn.cdc.gov/nchs/data/nhanes3/1a/lab.dat",
+      "retrieved_utc": "2026-12-14T04:16:50Z",
+      "bytes": 57945628,
+      "sha256": "b87ae166c02e4907b08b7a52a1c01122b4173ec2970b891b624f43cedc038e48"
+    },
+    "labse.sas": {
+      "url": "https://wwwn.cdc.gov/nchs/data/nhanes3/3a/labse.sas",
+      "retrieved_utc": "2026-12-14T03:45:24Z",
+      "bytes": 55944,
+      "sha256": "d733af58ce19836507f1d287135c1a3511dbe36e8145091564d29386cbf8b786"
+    },
+    "labse.dat": {
+      "url": "https://wwwn.cdc.gov/nchs/data/nhanes3/3a/labse.dat",
+      "retrieved_utc": "2026-12-14T04:16:56Z",
+      "bytes": 1804220,
+      "sha256": "29f9fc2c63d3191fae86dea8429092cf202a9cf60ba7046b9513440f8841c2fe"
+    }
+  }
+}

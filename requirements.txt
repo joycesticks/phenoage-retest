@@ -1,0 +1,5 @@
+# CPython 3.12.16. NumPy is the only imported third-party dependency.
+numpy==2.3.5
+# Pinned reference environment. Neither package is imported by either study.
+pandas==2.2.3
+scipy==1.16.3

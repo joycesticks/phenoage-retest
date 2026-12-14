@@ -1,0 +1,17 @@
+3,888 two-person scenarios plus worked examples pass
+All 28 blank fields and their prespecified numeric missing codes pass.
+scoring, selected cutoffs and eligibility cases pass. maximum direct error 4.547473508864641e-13
+valid count and diagnostic quantiles (9322, -3.0, 8.0)
+valid count and diagnostic quantiles (9362, 3.0, 4.0)
+valid count and diagnostic quantiles (8728, -6.666667, 4.0)
+All three diagnostic intervals must be withheld because valid draws < 9,500.
+Score interval edge cases pass. NumPy 2.3.5
+2026-12-14T03:58:45Z synthetic test environment {'Python': '3.12.16', 'system': 'Darwin', 'OS': '15.6', 'arch': 'arm64', 'numpy': '2.3.5', 'pandas': '2.2.3', 'scipy': 'absent'}
+PASS all 28 field ranges, blanks, numeric missing tokens, age, interval, fasting and duplicate rules
+PASS actual parser, intervals 1/6/4/2, creatinine, score, decomposition and 801 direct comparisons. Max error 4.547473508864641e-13
+PASS forward 9322 valid draws. Diagnostic endpoints (-3.0, 8.0) withheld
+PASS reverse 9362 valid draws. Diagnostic endpoints (3.0, 4.0) withheld
+PASS forward_minus_reverse 8728 valid draws. Diagnostic endpoints (-6.666667, 4.0) withheld
+PASS classification, fixed-age identity, example counts and means, sparse rules and score intervals
+PASS end-to-end synthetic Study 1 and Study 2, including reconciliation, missing inputs and empty cohorts
+2026-12-14T03:58:45Z PASS all production tests. No participant records accessed in these tests.
